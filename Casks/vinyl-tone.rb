@@ -1,6 +1,6 @@
 cask "vinyl-tone" do
-  version "2.11.1"
-  sha256 "6b8caa045c304ff67d6672031263a526838c6619df40b95f7834e97f9098380c"
+  version "2.12.0"
+  sha256 "b78379163642acf80d2ecdd4641ec6215799b863b89ee02129e9ba32c1d5a325"
 
   url "https://github.com/EugeneFender/vinyl-tone/releases/download/v#{version}/VinylTone-#{version}.dmg"
   name "Vinyl Tone"
